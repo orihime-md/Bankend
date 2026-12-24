@@ -1,0 +1,13 @@
+{
+  "name": "demo-login-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo-only API starter for a zero-balance app onboarding flow",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
